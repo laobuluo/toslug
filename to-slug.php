@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: ToSlug
- * Plugin URI: https://www.lezaiyun.com/939.html
+ * Plugin URI: https://www.laojiang.me/7251.html
  * Description: 自动生成随机或MD5-based的WordPress文章别名。公众号：<span style="color: red;">老蒋朋友圈</span>
 * Version: 1.0.0
  * Author: 老蒋和他的小伙伴
- * Author URI: https://www.lezaiyun.com/
+ * Author URI: https://www.laojiang.me
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: toslug
